@@ -1,0 +1,60 @@
+.face-container {
+    grid-row: 1/3;
+    grid-column: 1/2;
+
+    display: flex;
+    position: absolute;
+    left: calc(50% - 110px);
+    top: 20px;
+    width: 220px;
+    height: 220px;
+    overflow: hidden;
+    background-image: url(../images/faceClose.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover, cover;
+    transition: all 0.01s ease-out;
+}
+
+.face-container.hidden {
+    display: none;
+}
+
+.face-container.stop{
+    background-image: url(../images/faceClose.png);
+}
+
+.face-container[loading="0"] {
+    background-image: url(../images/faceClose.png);
+}
+
+.face-container[loading="1"] {
+    background-image: url(../images/faceOpen.png);
+}
+
+/* Inside */
+.inside-face-container {
+    display: flex;
+    
+    overflow: hidden;
+    background-image: url(../images/faceClose.png);
+    background-size: 170px 150px;
+    background-repeat: no-repeat;
+    background-position: center center;
+    transition: all 0.01s ease-out;
+    transform: rotate(20deg);
+
+    padding: 15px;
+}
+
+.inside-face-container.hidden {
+    display: none;
+}
+
+.inside-face-container[loading="0"] {
+    background-image: url(../images/faceClose.png);
+}
+
+.inside-face-container[loading="1"] {
+    background-image: url(../images/faceOpen.png);
+}

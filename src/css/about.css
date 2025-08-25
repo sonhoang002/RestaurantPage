@@ -1,0 +1,25 @@
+.about-outer-container {
+    height: 100%;
+    width: 100%;
+
+    background-image: url("../images/backgroundAbout.png");
+    position: relative;
+}
+
+.who-div {
+    position: absolute;
+    height: 39%;
+    width: 14%;
+
+    top: 38%;
+    left: 11%;
+}
+
+.inspiration-div {
+    position: absolute;
+    height: 39%;
+    width: 12%;
+
+    top: 38%;
+    right: 21%;
+}

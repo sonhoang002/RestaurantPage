@@ -1,0 +1,22 @@
+.transition-door {
+    background-image: url(../images/Animation/close.png);
+    z-index: 3;
+
+    position: absolute;
+    display: flex;
+    height: calc(100% - 250px);
+    width: 100vw;
+    transition: transform 0.5s ease;
+}
+
+.transition-door[deloading="0"] {
+    transform: translateY(-722px);
+}
+
+.transition-door[loading="0"] {
+    transform: translateY(0px);
+}
+
+.transition-door.open {
+    /* display: none; */
+}

@@ -1,0 +1,75 @@
+#homeBtn {
+    background-image: url("../images/homeOnly.png");  
+}
+
+#homeBtn[loading="0"] {
+    background-image: url("../images/Animation/handHome.png");
+}
+
+#homeBtn[loading="1"] {
+    background-image: url("../images/Animation/halfHome.png");
+}
+
+#homeBtn.finish {
+    background-image: url("../images/Animation/fullHome.png");
+}
+
+#homeBtn[deloading="0"] {
+    background-image: url("../images/Animation/halfHome.png");;
+}
+
+#homeBtn[deloading="1"] {
+    background-image: url("../images/Animation/handHome.png");
+}
+
+/*  */
+
+#aboutBtn {
+    background-image: url("../images/aboutOnly.png");
+}
+
+#aboutBtn[loading="0"] {
+    background-image: url("../images/Animation/handAbout.png");
+}
+
+#aboutBtn[loading="1"] {
+    background-image: url("../images/Animation/halfAbout.png");
+}
+
+#aboutBtn.finish {
+    background-image: url("../images/Animation/fullAbout.png");
+}
+
+#aboutBtn[deloading="0"] {
+    background-image: url("../images/Animation/halfAbout.png");
+}
+
+#aboutBtn[deloading="1"] {
+    background-image: url("../images/Animation/handAbout.png");
+}
+
+/*  */
+
+#menuBtn {
+    background-image: url("../images/menuOnly.png");
+}
+
+#menuBtn[loading="0"] {
+    background-image: url("../images/Animation/handMenu.png");
+}
+
+#menuBtn[loading="1"] {
+    background-image: url("../images/Animation/halfMenu.png");
+}
+
+#menuBtn.finish {
+    background-image: url("../images/Animation/fullMenu.png");
+}
+
+#menuBtn[deloading="0"] {
+    background-image: url("../images/Animation/halfMenu.png");
+}
+
+#menuBtn[deloading="1"] {
+    background-image: url("../images/Animation/handMenu.png");
+}
